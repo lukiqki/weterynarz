@@ -12,7 +12,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import org.w3c.dom.Text
+
 
 class MainActivity : AppCompatActivity() {
     @SuppressLint("MissingInflatedId")
@@ -56,15 +56,15 @@ class MainActivity : AppCompatActivity() {
         lista.setOnItemClickListener { _, _,  position, _ ->
             when(position){
                 0 -> {
-                    suwak.progress = 18
+                    suwak.max = 18
                     gatunek = "pies"
                 }
                 1 -> {
-                    suwak.progress = 20
+                    suwak.max = 20
                     gatunek = "kot"
                 }
                 2 -> {
-                    suwak.progress = 8
+                    suwak.max = 8
                     gatunek = "świnka morska"
                 }
             }
